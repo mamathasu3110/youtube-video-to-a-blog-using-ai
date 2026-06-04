@@ -52,7 +52,7 @@ Example — Ollama (local):
 
 ```env
 LLM_PROVIDER=ollama
-OLLAMA_BASE_URL=http://10.100.20.76:11434
+OLLAMA_BASE_URL=http://
 OLLAMA_MODEL_FAST=qwen2.5:7b
 OLLAMA_MODEL_WRITE=llama3.1:8b
 ```
