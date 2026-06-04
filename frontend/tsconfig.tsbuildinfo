@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/client.ts","./src/components/healthpill.tsx","./src/components/jobdetail.tsx","./src/components/joblist.tsx","./src/components/pipelineprogress.tsx","./src/components/statusbadge.tsx","./src/utils/jobutils.ts"],"version":"5.9.3"}
